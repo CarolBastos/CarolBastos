@@ -10,7 +10,7 @@
   <a href="mailto:bastoscarol292@gmail.com">
     <img src="https://img.shields.io/badge/gmail-D14836?&style=for-the-badge&logo=gmail&logoColor=white&link=mailto:bastoscarol292@gmail.com">
   </a>
-  <a href="https://carolbastos.dev.br" target="_blank" rel="noopener noreferrer">
+  <a href="https://carolbastos.dev.br/?utm_source=github&utm_medium=referral&utm_campaign=perfil" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white">
   </a> 
 </div>
